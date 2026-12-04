@@ -6,13 +6,16 @@ Status badges used in the image:
 - **CONFIRMED** — reported by two or more independent outlets
 - **OFFICIAL** — an agency, official body or data release
 - **REPORTED** — one outlet or aggregator only; wording kept cautious
+- **CLAIM** — one side's statement, not independently verified
 
 Where outlets disagreed, the image uses the cautious figure ("at least").
 
 ## Large cards
 
 ### 1. Ukraine · War — Russian daytime strike hits a Kyiv shopping centre — CONFIRMED
-- At least 4 killed at a shopping centre in Obolon, northern Kyiv; another civilian killed elsewhere in the capital (Al Jazeera).
+- First official count: at least 5 dead in Kyiv (Ukrinform; Al Jazeera: at least 4 at the Obolon shopping centre plus 1 elsewhere). Kyiv mayor Vitali Klitschko later said at least 10 were killed on Thursday (France 24). The image gives both, attributed.
+- https://www.ukrinform.net/rubric-ato/4191292-death-toll-from-russian-attack-on-kyiv-rises-to-five.html
+- https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships
 - AP: Russia struck a mall and other sites across Ukraine, killing at least 5 civilians; at least 33 civilians killed over three straight days of strikes.
 - Higher tolls exist (Kyiv Independent: 6 dead in Kyiv city and oblast); the image uses the lower figure.
 - https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre
@@ -32,7 +35,7 @@ Where outlets disagreed, the image uses the cautious figure ("at least").
 - https://theprint.in/politics/delimitation-bill-clears-rajya-sabha-test-with-177-votes-in-favour-65-against/3116509/
 - https://www.outlookindia.com/national/delimitation-bill-passed-rajya-sabha-177-65-lok-sabha-850-seats-womens-reservation-amit-shah
 
-## Small cards
+## Small cards (v2 numbering in the image: 4 climate, 5 Bitcoin, 6 Kim, 7 Europa Clipper, 8 Horn of Africa, 9 Mexico, 10 Gaza, 11 chess)
 
 ### 4. Global · Climate — November first calendar month above 2°C — REPORTED (preliminary data)
 - Preliminary Copernicus data reported 2–3 Dec: November 2026 averaged about 2.05°C above the 1850–1900 level. Not the final monthly bulletin; a single month is not a breach of the Paris long-term goal.
@@ -82,7 +85,16 @@ Where outlets disagreed, the image uses the cautious figure ("at least").
 - https://en.bd-pratidin.com/international/2026/12/03/74226
 - https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc
 
+### Mexico · Trade — Mexico upbeat on a US tariff deal — CONFIRMED
+- Sheinbaum said on Thu 3 Dec she is optimistic about an interim deal lowering US Section 232 tariffs on autos and metals, ahead of the G20 (Reuters via US News and ThePrint; Mexico News Daily mañanera recap).
+- https://www.usnews.com/news/world/articles/2026-12-03/mexicos-sheinbaum-optimistic-on-us-tariff-relief-on-autos-metals-ahead-of-g20
+- https://theprint.in/world/mexicos-sheinbaum-optimistic-on-us-tariff-relief-on-autos-metals-ahead-of-g20/3117058/
+- https://mexiconewsdaily.com/politics/sheinbaum-us-interim-trade-deal-december-3-mananera/
+
 ## Also on Thursday 3 December (one-liners)
+- Russia's defence ministry says it downed 918 Ukrainian drones overnight into Thursday — CLAIM — https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships
+- Mexico detains four mayors in Sheinbaum's anti-corruption drive — REPORTED — https://www.bloomberg.com/news/articles/2026-12-03/mexico-arrests-four-mayors-in-sheinbaum-crackdown-on-corruption
+- US jobless claims and Wall Street close (cards 5 and 10 above) moved to this list in v2
 - Ukraine: AP counts at least 33 civilians killed in three days of strikes — CONFIRMED (AP via OPB, above)
 - USA: Commerce Secretary Lutnick to testify to the Senate later in December — REPORTED (CBS live updates, above)
 - USA: continuing jobless claims rose 44,000 to 1.73 million — OFFICIAL (ANI, above)
@@ -103,6 +115,8 @@ Where outlets disagreed, the image uses the cautious figure ("at least").
 - Kyiv National Opera hit, drone at German embassy: 2 Dec (Euronews, AP above)
 - NSA post-quantum advisory: issued 2 Dec (Bitcoin fall was 3 Dec)
 - Pieter Coetzé's 47.89 s 100 m backstroke world record in Beijing: Wednesday 2 Dec — https://theherald.co.za/sport/more-sport/2026-12-02-coetze-smashes-world-record-en-route-to-100m-backstroke-gold/
+- Papua New Guinea's parliament rejects ratifying Bougainville's independence vote (81–25): Wednesday 2 Dec — https://www.rnz.co.nz/news/pacific/2953407/png-mps-reject-ratification-of-bougainville-independence-vote
+- Brazil Q3 GDP (−0.4%) released by IBGE: 2 Dec — https://www.riotimesonline.com/the-big-read-brazil-3-december-2026/
 - First Bundibugyo Ebola vaccine doses in Ituri, DR Congo: 1 Dec — https://www.africanews.com/2026/12/01/volunteers-in-drc-receive-candidate-vaccine-against-bundibugyo-strain-of-ebola/
 
 ## Leads dropped (could not confirm for 3 December)

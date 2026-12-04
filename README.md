@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/news-image-20261203/StephenC98/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
 An entry for the make.fun bounty **["Sum up 3 December's world news in one image"](https://make.fun/bounty/news-image-20261203)**
-(`news-image-20261203`). `main.ts` copies the committed `entry.png` (1024 × 1024 PNG, about 218 KB)
+(`news-image-20261203`). `main.ts` copies the committed `entry.png` (1024 × 1024 PNG, about 235 KB)
 to `/output/entry.png`, so both runs write identical bytes and nothing needs the network.
 
 ![entry](entry.png)
@@ -18,14 +18,15 @@ A newspaper-style front page for a single day, Thursday 3 December 2026:
 - **"Thursday in numbers"** strip: 181,000 US jobless claims (lowest since 1969), about 2.05°C
   (November above pre-industrial, preliminary), 177–65 (India's upper-house vote), about $51,000
   (Bitcoin's two-year low), 3,200 km (Europa Clipper's Earth flyby), $2.8 bn (UN famine-aid gap).
-- **3 large cards**: Russian strike on a Kyiv shopping centre; Nvidia's Jensen Huang before the US
-  Senate; India's Rajya Sabha vote for an 850-seat Lok Sabha. Each has a "Why it matters" line.
-- **9 small cards**: climate, US jobs, Bitcoin, Kim Jong Un leaving China, Europa Clipper, the World
-  Chess Championship, Wall Street, the UN famine warning for the Horn of Africa, the Gaza storm.
+- **11 story cards, each with its own drawn scene**: the Russian strike on a Kyiv shopping centre
+  (lead), Nvidia's Jensen Huang before the US Senate, India's vote for an 850-seat Lok Sabha,
+  November above 2°C, Bitcoin's two-year low, Kim Jong Un leaving China, the Europa Clipper flyby,
+  the UN famine warning for the Horn of Africa, Mexico's US tariff talks, the Gaza storm, and the
+  World Chess Championship.
 - **World map** with numbered pins that match the cards.
-- **"Also on Thursday 3 December"**: 12 shorter items with sources.
+- **"Also on Thursday 3 December"**: 10 shorter items with status badges.
 - **"Date check"** box: tempting stories from 1–2 December that were deliberately left out.
-- **Badges**: CONFIRMED (2+ outlets), OFFICIAL (agency/data release), REPORTED (one outlet, early figures).
+- **Badges**: CONFIRMED (2+ outlets), OFFICIAL (agency/data release), REPORTED (one outlet, early figures), CLAIM (one side, unverified).
 
 Every fact, with source links and the leads that were dropped, is in [SOURCES.md](SOURCES.md).
 
